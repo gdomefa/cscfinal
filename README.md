@@ -9,8 +9,6 @@ _underlined_
 *italicized*
 **bolded**
 
-
-Complete both components individually. The deadlines and submission instructions below are for Learning by Crafting.
 ## Deadlines
 
 | What’s due | Deadline |
