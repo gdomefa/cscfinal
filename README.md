@@ -1,4 +1,5 @@
-# CSC110 Final Activities | Foundations Path
+# CSC110 Final Activities | Foundations Path 
+can i edit and commit after editing in r studio?
 
 The **Foundations** path ends with two individual components: a _final examination_ and a _Learning by Crafting_ activity. 
 
