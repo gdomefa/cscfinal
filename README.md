@@ -1,9 +1,17 @@
-# CSC110 Final Activities | Foundations Path 
+# CSC110 Foundations Path | Homework and Activity Goals
 
-## Objective
+## In Class Activity Objective
+
+The goal of the **in class activity** is to help students learn how to properly modify a list. By the end of this activity, students will be able to identify bugs when modifying a list, especially when using iteration.
+
+### In Class Activity Steps
+1. The list can be provided or created, and the order of the artist names should be the order in which they're performing.
+
+2. The first function will include using a for loop or while loop to remove names from the artist list. Using this, they will use the `remove()` function to see how bugs can be created when trying to remove absent artists.
+
+3. The second function will be focused on using functions to add new artists into the list. This will include functions like `insert()` and `append()`.
+## Homework Objective
 The goal of the **homework** is to...
-
-The goal of the **in class activity** is to..
 
 _underlined_
 *italicized*
