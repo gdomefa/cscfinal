@@ -16,11 +16,14 @@ def low_temp(county, day, temp):
     """This function should use loops to find which day of the week and county
     had the lowest temperature"""
     lowest = temp[0][0]
-    for county in range(len(temp)):
-        for day in range(len(temp[county])):
-            if day < lowest:
-                lowest = day
-    print(lowest)
+  for location in range(len(temp)):
+        for date in range(len(temp[location])): # since its a nested loop, the first is the county and the second is the day
+            if temp[location][date] < lowest:
+                lowest = temp[location][date] # find lowest temperature
+                name = county[location]
+                week_day = day[location]
+        
+    return lowest, name, week_day
         
 
 def city_avg():
@@ -36,7 +39,7 @@ def main():
     #DO NOT MODIFY ABOVE THIS LINE:
     #_____________________________
     #weekly_temp(counties, temp)
-    low_temp(counties, days, temp)
+    lowest_temp, lowest_county, day = low_temp(counties, days, temp)
 
 if __name__ == "__main__":
     main()
