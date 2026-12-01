@@ -54,7 +54,7 @@ def main():
     lowest_county, day, lowest_temp = low_temp(counties, days, temp)
     print(f"{lowest_county} had the lowest temperature of {lowest_temp} degrees on {day}")
     high_county, highest_avg = avg(counties, temp)
-    print(f"{high_county} had the highest average of {highest_avg} degrees.")
+    print(f"{high_county} had the highest average temperature of {highest_avg} degrees.")
     
 
 if __name__ == "__main__":
