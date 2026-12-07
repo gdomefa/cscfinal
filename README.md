@@ -26,13 +26,50 @@ The lists of county names, temperatures, and days of the week are set. You canno
 ```
     counties = ["Berkshire", "Franklin", "Hampden", "Hampshire"]
 
-    temp = [[49, 37, 42, 49, 48],
-            [58, 44, 46, 54, 55],
-            [56, 43, 45, 52, 53],
-            [56, 44, 45, 52, 52]]
+    temp = [[49, 37, 42, 49, 48], <- Berkshire
+            [58, 44, 46, 54, 55], <- Franklin
+            [56, 43, 45, 52, 53], <- Hampden
+            [56, 44, 45, 52, 52]] <- Hampshire
             
     days = ["Mon.", "Tues.", "Wed.", "Thur.", "Fri."] 
 ``` 
+
+### Before you code: A PLAN
+You should **code a plan** prior to completing each function. If you don't plan the idea before using the keyboard, you might get a bit lost. If you need help, you MUST show your plan first.
+  * It should be made before editing the program.
+  * Your plan should include the potential errors you considered in your logic.
+
+## Your Tasks:
+  1) Make the `weekly_temp` function to create a chart of the each counties weather over five days.
+  2) Make the `low_temp` function to find the county with the county that had the lowest temperature and which day.
+  3) Make the `avg` function to find the county with the highest average temperature.
+  4) Complete the `main` function.
+
+## Using strings, characters, and loops with lists
+  * 1
+  * 2
+  * 3
+  * 4
+  
+## Task 1: weekly_temp
+The `weekly_temp` function only takes the lists `counties` and `temp` and does the following:
+
+The result for this function should be
+```
+County    Mon Tue Wed Thu Fri
+Berkshire  49  37  42  49  48  
+Franklin   58  44  46  54  55  
+Hampden    56  43  45  52  53  
+Hampshire  56  44  45  52  52
+```
+## Task 2: low_temp
+
+## Task 3: avg
+
+## Task 4: main
+
+
+
 # ---------------------------------------------------
 ## Deadlines -
 
