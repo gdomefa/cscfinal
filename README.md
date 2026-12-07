@@ -23,14 +23,16 @@ The theme of this homework is a **weather report** of Western Massachusetts.
 In this homework we are going to use nested loops to record information from three different lists. The report will include three things: A chart of each counties weather over the course of a week, the county and day of the week with the lowest temperature, and the county with the highest average temperature. The task is to complete the necessary functions to acquire that information, and then print a report. 
 The lists of county names, temperatures, and days of the week are set. You cannot alter them:
 
-    `counties = ["Berkshire", "Franklin", "Hampden", "Hampshire"] `
+    ```
+    counties = ["Berkshire", "Franklin", "Hampden", "Hampshire"]
 
-    `temp = [[49, 37, 42, 49, 48],
+    temp = [[49, 37, 42, 49, 48],
             [58, 44, 46, 54, 55],
             [56, 43, 45, 52, 53],
-            [56, 44, 45, 52, 52]]`
+            [56, 44, 45, 52, 52]]
             
-    `days = ["Mon.", "Tues.", "Wed.", "Thur.", "Fri."] ` 
+    days = ["Mon.", "Tues.", "Wed.", "Thur.", "Fri."] 
+    ``` 
 # ---------------------------------------------------
 ## Deadlines -
 
