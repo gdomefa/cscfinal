@@ -71,7 +71,7 @@ You should **code a plan** prior to completing each function. If you don't plan 
   
 ## Task 1: weekly_temp
 The `weekly_temp` function only takes the lists `counties` and `temp` and does the following:
-#### define the function
+### define the function
 
 The result for this function should be
 ```
