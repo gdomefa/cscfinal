@@ -4,20 +4,33 @@
 
 The goal of the **in class activity** is to help students learn how to properly modify a list. By the end of this activity, students will be able to identify bugs when modifying a list, especially when using iteration.
 
-### In Class Activity Steps
+### In Class Activity | Steps & Instructor Guide
 1. The list can be provided or created, and the order of the artist names should be the order in which they're performing.
 
 2. The first function will include using a for loop or while loop to remove names from the artist list. Using this, they will use the `remove()` function to see how bugs can be created when trying to remove absent artists.
 
 3. The second function will be focused on using functions to add new artists into the list. This will include functions like `insert()` and `append()`.
+
 ## Homework Objective
 The goal of the **homework** is to...
 
 _underlined_
 *italicized*
 **bolded**
+## Homework | Student Instructions
+The theme of this homework is a **weather report** of Western Massachusetts.
 
-## Deadlines
+In this homework we are going to use nested loops to record information from three different lists. The report will include three things: A chart of each counties weather over the course of a week, the county and day of the week with the lowest temperature, and the county with the highest average temperature. The task is to complete the necessary functions to acquire that information, and then print a report. 
+The lists of county names, temperatures, and days of the week are set. You cannot alter them:
+
+`counties = ["Berkshire", "Franklin", "Hampden", "Hampshire"] `
+    `temp = [[49, 37, 42, 49, 48], # Berkshire
+            [58, 44, 46, 54, 55], # Franklin
+            [56, 43, 45, 52, 53], # Hampden
+            [56, 44, 45, 52, 52]] # Hampshire`
+    `days = ["Mon.", "Tues.", "Wed.", "Thur.", "Fri."] ` 
+# ---------------------------------------------------
+## Deadlines -
 
 | What’s due | Deadline |
 |---|---|
