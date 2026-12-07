@@ -17,7 +17,7 @@ The first task is to remove an artist in the defined `cancel` function. However,
  * Ask students what they think will happen when using this function in main.
  * Run the incorrect code to use the function
 This function attempts to use a for loop to remove an object from the list. It attempts to use the variable "name" in the for loop, which instead checks the indexes. `"For [0,1,2] in list, remove"` The result of this is that as the list is being iterated over, object indexes are changing, and three out of five of them have been removed.
- * Change the code into the correct version
+ * Change the code into a correct version. Ex:
    ```
    if name in artist:
       artist.remove(name)
