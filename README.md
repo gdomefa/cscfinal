@@ -9,8 +9,25 @@ The goal of the **in class activity** is to help students learn how to properly 
  
 2. The first function will include using a for loop or while loop to remove names from the artist list. Using this, they will use the `remove()` function to see how bugs can be created when trying to remove absent artists.
 
-3. The second function will be focused on using functions to add new artists into the list. This will include functions like `insert()` and `append()`.
+3. The second function will be focused on using functions to add new artists into the list. This will include the `insert()` function.
 
+The theme of this exercise is **musical artists on a festival set list**. Some artists have to cancel and must be removed from the list. Some artists can be a replacement and will be added to the list.
+
+The first task is to remove an artist in the defined `cancel` function. However, the code for this function is incorrect and will not work properly.
+ * Ask students what they think will happen when using this function in main.
+ * Run the incorrect code to use the function
+This function attempts to use a for loop to remove an object from the list. It attempts to use the variable "name" in the for loop, which instead checks the indexes. `"For [0,1,2] in list, remove"` The result of this is that as the list is being iterated over, object indexes are changing, and three out of five of them have been removed.
+ * Change the code into the correct version
+   ```
+   if name in artist:
+      artist.remove(name)
+   ```
+
+The second task is to add an artist using the `insert` in the defined `addNew` function. The goal of this is to add an artist into a specific spot on the performance setlist.
+ * Explanation of the insert function
+     * e.g "index first, object second"
+     * Adding an object into a specific spot in the list
+  
 ## Homework Objective
 The goal of the **homework** is to...
 
