@@ -24,10 +24,10 @@ In this homework we are going to use nested loops to record information from thr
 The lists of county names, temperatures, and days of the week are set. You cannot alter them:
 
 `counties = ["Berkshire", "Franklin", "Hampden", "Hampshire"] `
-    `temp = [[49, 37, 42, 49, 48], # Berkshire
-            [58, 44, 46, 54, 55], # Franklin
-            [56, 43, 45, 52, 53], # Hampden
-            [56, 44, 45, 52, 52]] # Hampshire`
+    `temp = [[49, 37, 42, 49, 48],
+            [58, 44, 46, 54, 55],
+            [56, 43, 45, 52, 53],
+            [56, 44, 45, 52, 52]]`
     `days = ["Mon.", "Tues.", "Wed.", "Thur.", "Fri."] ` 
 # ---------------------------------------------------
 ## Deadlines -
