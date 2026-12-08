@@ -111,16 +111,19 @@ The `avg` function takes the `county` and `temp` lists as parameters, and return
 ## Task 4: main
 Complete the following steps after the included line:
  1. Use `weekly_temp` to print the temperature chart.
+ 2. Call to `low_temp` to record the county name, lowest temperature, and day of the week
+  * Example of a following print statement: `Philadelphia had the lowest temperature of 78 degrees on Thu.`
+ 3. Call to `avg` to record the county name and highest average temperature
+  * Example of a following print statement: `Boston had the highest average temperature of 67.4 degrees.`
 
+
+## Example Result
 ```
-    weekly_temp(counties, temp)
-    print()
-    lowest_county, day, lowest_temp = low_temp(counties, days, temp)
-    print(f"{lowest_county} had the lowest temperature of {lowest_temp} degrees on {day}")
-    high_county, highest_avg = avg(counties, temp)
-    print(f"{high_county} had the highest average temperature of {highest_avg} degrees.")
+This will include an example chart with different temps and cities + the above example print statement results
 ```
 
+## STEPS TO SOLVE THE HOMEWORK
+Something similar to the one from HW05
 
 # ---------------------------------------------------
 ## Deadlines -
