@@ -80,7 +80,12 @@ The `weekly_temp` function only takes the lists `counties` and `temp` and does t
 ### define the function
 
 For this problem, you need to define the function. It takes two parameters and returns nothing. It only needs to print the chart. 
- 1. Print the name row 
+ 1. Print the column name row with the words "County Mon Tue Wed Thu Fri"
+    * Note: there should be four spaces in between County and Monday
+ 2. Print the name of each county, and the corresponding weather from the `temp` list
+    * there should be 10 spaces in between the name of the county and its temperatures
+    * Each temperature should be followed by two spaces
+       * Hint: you will need to use an f string in your print statement
 The result for this function should be
 ```
 County    Mon Tue Wed Thu Fri
@@ -90,11 +95,31 @@ Hampden    56  43  45  52  53
 Hampshire  56  44  45  52  52
 ```
 ## Task 2: low_temp
+The `low_temp` function takes all three lists as parameters, and returns the county name, day of the week, and lowest temperature.
+1. Use a nested loop to check each individual temperature in the `temp` list.
+2. Use an if statement to find the lowest temperature
+   * **Hint**: You should have already assumed that the lowest temperature is the very first one
+   * Set the lowest number as the current county temperature
+   * Record the day and county
 
 ## Task 3: avg
+The `avg` function takes the `county` and `temp` lists as parameters, and returns the highest average temperature along with the county name.
+ * For this task, you will need to use the `mean` function from the statistics module.
+ * Find which list in `temp` has the highest average
+ * Record the average and the county
 
 ## Task 4: main
+Complete the following steps after the included line:
+ 1. Use `weekly_temp` to print the temperature chart.
 
+```
+    weekly_temp(counties, temp)
+    print()
+    lowest_county, day, lowest_temp = low_temp(counties, days, temp)
+    print(f"{lowest_county} had the lowest temperature of {lowest_temp} degrees on {day}")
+    high_county, highest_avg = avg(counties, temp)
+    print(f"{high_county} had the highest average temperature of {highest_avg} degrees.")
+```
 
 
 # ---------------------------------------------------
