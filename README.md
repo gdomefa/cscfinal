@@ -15,6 +15,7 @@ The theme of this exercise is **musical artists on a festival set list**. Some a
 
 The first task is to remove an artist in the defined `cancel` function. However, the code for this function is incorrect and will not work properly.
  * Ask students what they think will happen when using this function in main.
+   * Responses will show students' familiarity with list modification and understanding of the interpreter
  * Run the incorrect code to use the function
 This function attempts to use a for loop to remove an object from the list. It attempts to use the variable "name" in the for loop, which instead checks the indexes. `"For [0,1,2] in list, remove"` The result of this is that as the list is being iterated over, object indexes are changing, and three out of five of them have been removed.
  * Change the code into a correct version. Ex:
@@ -24,9 +25,14 @@ This function attempts to use a for loop to remove an object from the list. It a
    ```
 
 The second task is to add an artist using the `insert` in the defined `addNew` function. The goal of this is to add an artist into a specific spot on the performance setlist.
+ * Students can first get 2-3 minutes to complete on their own
  * Explanation of the insert function
      * e.g "index first, object second"
      * Adding an object into a specific spot in the list
+   ```
+    if name not in artist:
+        artist.insert(spot, name)
+   ```
   
 ## Homework Objective
 The goal of the **homework** is to...
@@ -73,6 +79,8 @@ You should **code a plan** prior to completing each function. If you don't plan 
 The `weekly_temp` function only takes the lists `counties` and `temp` and does the following:
 ### define the function
 
+For this problem, you need to define the function. It takes two parameters and returns nothing. It only needs to print the chart. 
+ 1. Print the name row 
 The result for this function should be
 ```
 County    Mon Tue Wed Thu Fri
