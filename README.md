@@ -131,8 +131,3 @@ Boston had the highest average temperature of 53.4 degrees.
 1. PLAN your solution on paper.
 2. Test the paper solution with example values.
 3. In small increments, transcribe your solution to python and run the program each time to check for syntax errors.
-
-# ______________________
-_underlined_
-*italicized*
-**bolded**
