@@ -110,9 +110,9 @@ The `avg` function takes the `county` and `temp` lists as parameters, and return
 Complete the following steps after the included line:
  1. Use `weekly_temp` to print the temperature chart.
  2. Call to `low_temp` to record the county name, lowest temperature, and day of the week
-  * Example of a following print statement: `Newark had the lowest temperature of 78 degrees on Thu.`
+  * Example of a following print statement: `Newark had the lowest temperature of 36 degrees on Fri.`
  3. Call to `avg` to record the county name and highest average temperature
-  * Example of a following print statement: `Boston had the highest average temperature of 67.4 degrees.`
+  * Example of a following print statement: `Boston had the highest average temperature of 53.4 degrees.`
 
 
 ## Example Result
@@ -123,7 +123,7 @@ Chicago    47  57  51  41  39
 Boston     50  59  63  53  42  
 New York   48  58  62  42  40  
 
-Newark had the lowest temperature of 36 degrees on Mon.
+Newark had the lowest temperature of 36 degrees on Fri.
 Boston had the highest average temperature of 53.4 degrees.
 ```
 
