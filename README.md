@@ -121,7 +121,9 @@ This will include an example chart with different temps and cities + the above e
 ```
 
 ## STEPS TO SOLVE THE HOMEWORK
-Something similar to the one from HW05
+1. PLAN your solution on paper.
+2. Test the paper solution with example values.
+3. In small increments, transcribe your solution to python and run the program each time to check for syntax errors.
 
 # ______________________
 _underlined_
