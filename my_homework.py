@@ -4,14 +4,14 @@ import statistics
 def weekly_temp(county, temp):
     """This function should use loops to display a chart of
     the temperatures in each of counties over the week """
-    print("County Mon Tue Wed Thur Fri")
+    print(f"County    Mon Tue Wed Thu Fri")
     
     for name in range(len(temp)): # each list in temp is a county
-        print(county[name], end = " ")
+        print(f"{county[name]:10}", end = " ")
         for num in range(len(temp[name])): # within each county, there are numbers for temperatures
-            print(temp[name][num], end = " ")  # print each individual temperature in the counties       
+            print(temp[name][num], end = "  ")  # print each individual temperature in the counties       
         print()
-
+# print at all, then get to print nicely aligned
 def low_temp(county, day, temp):
     """This function should use loops to find which day of the week and county
     had the lowest temperature"""
@@ -21,7 +21,7 @@ def low_temp(county, day, temp):
             if temp[location][date] < lowest:
                 lowest = temp[location][date] # find lowest temperature
                 name = county[location]
-                week_day = day[location]
+                week_day = day[date]
         
     return name, week_day, lowest
         
