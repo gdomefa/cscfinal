@@ -67,10 +67,11 @@ You should **code a plan** prior to completing each function. If you don't plan 
   4) Complete the `main` function.
 
 ## Using strings, characters, and loops with lists
-  * 1
-  * 2
-  * 3
-  * 4
+  * In this homework, we'll be using nested loops to print charts, compare values, and perform calculations. Remember that the boolean operators are `>`, `<`, `==`, `!=`, `<=`, and `>=`. 
+  * When iterating through a 2D list, you will need both the `range` and `len` function. For example: `range(len(list_name))`
+  * To calculate the average number in a list, you may use the `mean` function provided by the **statistics module**.
+  * To access a value in a list, you will need to use the square bracket access. Ex: `list_name[idx]`
+  * This homework will be working with **2D Lists**. To access a sublist value you will need to use the square brackets access. Ex: `list_name[outer_idx][inner_idx]`
   
 ## Task 1: weekly_temp
 The `weekly_temp` function only takes the lists `counties` and `temp` and does the following:
